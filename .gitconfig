@@ -1,0 +1,12 @@
+[user]
+    name = Mary Bernard
+    email = bernard.mary.53@gmail.com
+[init]
+    defaultBranch = main
+[pull]
+    rebase = false
+[alias]
+    co = checkout
+    br = branch
+    st = status
+    lg = log --oneline --graph --all
